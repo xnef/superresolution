@@ -16,3 +16,9 @@
 [submodule "modules/wisteria"]
 	path = modules/wisteria
 	url = https://github.com/IReallyWantToSleep/Wisteria
+[submodule "d4r"]
+	path = d4r
+	url = https://github.com/countervolts/d4r.git
+[submodule "fsr4up-vk"]
+	path = fsr4up-vk
+	url = https://github.com/auz466/fsr4up-vk.git

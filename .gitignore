@@ -153,3 +153,5 @@ __pycache__
 /AGENTS.md
 /docs/agents
 /.workdir
+# Locally downloaded retail input and standalone overlay outputs
+/super_resolution-neoforge-*.jar

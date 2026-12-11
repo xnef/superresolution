@@ -1,0 +1,14 @@
+# Build outputs, native fixtures, and generated proprietary assets
+**/build/
+/out/
+/archive/
+/model-work/
+/minecraft-smoke/
+/minecraft-verification/
+**/__pycache__/
+**/*.jar
+**/*.dll
+**/*.so
+**/*.jfr
+**/weights.bin
+**/lut.bin
