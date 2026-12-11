@@ -1,5 +1,7 @@
 # Super Resolution — Linux Radeon
 
+**Русский** · [English](README.en.md)
+
 Форк мода Super Resolution для **Minecraft 1.21.1 / NeoForge**. Добавляет два отдельных апскейлера для Linux x86-64 с AMD Radeon и Mesa RADV:
 
 | Пункт в меню | Реализация |

@@ -1,5 +1,7 @@
 # Super Resolution для Linux с Radeon
 
+**Русский** · [English](README.en.md)
+
 Форк Super Resolution добавляет в **Minecraft 1.21.1 / NeoForge** два отдельных пункта: **D4R (DLSS for Radeon)** и **FSR 4 (Vulkan Linux)**. Оба используют нативный Vulkan через Mesa RADV; Wine во время игры не нужен. Исходные алгоритмы Super Resolution не заменены.
 
 На **Radeon 660M (Rembrandt)** проверены D4R Preset K / Dot2 и FSR 4.1.2 / INT8: оба записывали команды апскейлинга из потока рендера в мире Minecraft с Iris. Производительность и качество картинки не сравнивались; другие видеокарты и драйверы не гарантированы.
